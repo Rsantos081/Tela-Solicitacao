@@ -1,0 +1,43 @@
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+
+button {
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+.aceitar {
+    background: #4caf50;
+    color: white;
+}
+
+
+.recusar {
+    background: #f44336;
+    color: white;
+}
